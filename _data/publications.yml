@@ -19,6 +19,13 @@ groups:
     method: "EEG: SSVEP"
     figure: MATT2026
     alt: RESS scalp map showing normalized activation during the learned suppression task.
+
+  - title: Goal-specific probability cueing across objects, features, and categories 
+    authors: Ferguson R., Caruso1, V.D., **Zhang, Z.** & Carlisle, N.B.
+    badge: Under review
+    method: "Beh"
+    figure: Rory2026
+    alt: generalization of goal-specific probability cueing.
 - heading: Journal Publications
   papers:
 
