@@ -1,22 +1,159 @@
-main:
+# Add a matching image or video in assets/img/publications/ using the figure name below.
+groups:
+- heading: Preprints
+  papers:
 
-  - title: Continual Learning for Abdominal Multi-Organ and Tumor Segmentation
-    authors: Yixiao Zhang, Xinyi Li, Huimiao Chen, Alan Yuille, <strong>Yaoyao Liu*</strong>, Zongwei Zhou* (*Corresponding authors)
-    conference_short: MICCAI
-    conference: International Conference on Medical Image Computing and Computer-Assisted Intervention <strong>(MICCAI)</strong>, 2023.
-    pdf: https://arxiv.org/pdf/2306.00988.pdf
-    code: https://github.com/MrGiovanni/ContinualLearning
-    bibtex: https://bib.yliu.me/MICCAI23.txt
-    image: ./assets/img/teaser_example_2.png
-    notes: Early Accept
+  - title: Working memory adaptively recomputes plans amid distraction
+    authors: '**Zhang, Z.**, & Lewis-Peacock, J. A.'
+    badge: Preprint
+    figure: encode_combined
+    alt: Example trials showing movement paths and the timing of encoding and delay periods.
+    preprint: https://www.biorxiv.org/content/10.64898/2026.08.03.742569v1.full.pdf
+- heading: Under review
+  papers:
 
-  - title: "Mnemonics Training: Multi-Class Incremental Learning without Forgetting"
-    authors: <strong>Yaoyao Liu</strong>, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun
-    conference_short: CVPR
-    conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2020.
-    pdf: https://arxiv.org/pdf/2002.10211.pdf
-    code: https://github.com/yaoyao-liu/class-incremental-learning/tree/main/mnemonics-training
-    page: https://class-il.mpi-inf.mpg.de/mnemonics/
-    bibtex: https://class-il.mpi-inf.mpg.de/mnemonics/
-    notes: Oral Presentation
-    image: ./assets/img/teaser_example.png
+  - title: Proactive feature-specific suppression in a learned suppression task
+    authors: Tong, M., **Zhang, Z.**, Carlisle, N.B.
+    badge: Under review
+    figure: MATT2026
+    alt: RESS scalp map showing normalized activation during the learned suppression task.
+- heading: Journal Publications
+  papers:
+
+  - title: Working memory constraints on replanning following distraction
+    authors: '**Zhang, Z.**, & Lewis-Peacock, J.A. (2026)'
+    badge: Commun Psychol
+    figure: replanning
+    alt: Replanning task showing memory load and distraction intervals.
+    year: 2026
+    venue: Communications Psychology
+    pdf: https://www.nature.com/articles/s44271-026-00497-6
+    preprint: https://osf.io/preprints/psyarxiv/x2rdc_v1
+
+  - title: Orthogonal neural subspaces in working memory circuits support interference protection and flexible updates
+    authors: Yuezhang, L.†, **Ziyao, Z.†**, Lewis-Peacock, J.A., Wei, X.X. (2026)
+    badge: CCN
+    figure: neural-subspaces
+    alt: Neural trajectories during distractor and update trials.
+    year: 2026
+    equal_contribution: true
+    venue: Proceedings of the Conference on Cognitive Computational Neuroscience 2026 (CCN 2026)
+    pdf: https://openreview.net/pdf?id=BnpqsNjadn
+
+  - title: Rapid inversion of singleton distractor representations underlies learned attentional suppression
+    authors: '**Zhang, Z.**, & Lewis-Peacock, J.A. (2026)'
+    badge: J Neurosci
+    figure: singleton-inversion
+    alt: Spatial priority maps showing pop-out, inversion and target guidance.
+    year: 2026
+    venue: Journal of Neuroscience
+    pdf: https://www.jneurosci.org/content/early/2026/02/10/JNEUROSCI.1898-25.2026
+    preprint: https://www.biorxiv.org/content/10.1101/2025.10.08.680699v1
+
+  - title: Temporal expectation triggers competition in working memory that leads to forgetting
+    authors: Duan, Z.†, **Zhang, Z.†**, & Lewis-Peacock, J. A. (2026)
+    badge: Neuropsychologia
+    figure: temporal-expectation
+    alt: Evidence for face and scene memories across early and late delays.
+    year: 2026
+    equal_contribution: true
+    venue: Neuropsychologia
+    pdf: https://www.sciencedirect.com/science/article/pii/S0028393226002496
+    preprint: https://www.biorxiv.org/content/10.64898/2026.03.26.714304v1
+
+  - title: 'Neural distinctions between social and non-social reward anticipation: an examination of activation magnitude, representational patterns, individual differences, and functional connectivity'
+    authors: Jiang, Y., **Ziyao, Z.**, Khader, A., Church, J., Lewis-Peacock, J.A., Beer, J. (2026)
+    badge: J Cogn Neurosci
+    figure: reward-anticipation
+    alt: Brain regions involved in reward anticipation, shown from four views.
+    year: 2026
+    venue: Journal of Cognitive Neuroscience
+    pdf: https://direct.mit.edu/jocn/article-abstract/doi/10.1162/JOCN.a.2680/137959/Neural-Distinctions-between-Social-and-Nonsocial?redirectedFrom=fulltext
+
+  - title: The consequences of strategic prioritization in working memory
+    authors: Vergauwe, E., Hautekiet, C., **Zhang, Z.**, & Lewis-Peacock, J.A. (2026)
+    badge: Psychon Bull Rev
+    figure: strategic-prioritization
+    year: 2026
+    venue: Psychonomic Bulletin & Review
+    pdf: http://link.springer.com/article/10.3758/s13423-026-02922-7
+    preprint: https://osf.io/preprints/psyarxiv/4a2bu_v1
+
+  - title: Maintenance suppression enhances subsequent associative learning
+    authors: '**Zhang, Z.**, & Lewis-Peacock, J.A. (2025)'
+    badge: PNAS
+    figure: associative-learning
+    alt: Cortical activation maps for the maintenance suppression study.
+    year: 2025
+    venue: Proceedings of the National Academy of Sciences
+    pdf: https://www.pnas.org/doi/10.1073/pnas.2512322122
+
+  - title: Signal intrusion explains divergent effects of visual distraction on working memory
+    authors: '**Zhang, Z.** & Lewis-Peacock, J.A. (2025)'
+    badge: Psychol Sci
+    figure: signal-intrusion
+    alt: How distractor distance relates to memory bias, precision and guessing.
+    year: 2025
+    venue: Psychological Science
+    pdf: https://journals.sagepub.com/doi/10.1177/09567976251331039
+    preprint: https://osf.io/preprints/psyarxiv/zctew_v1
+
+  - title: Integration of history information drives serial dependence and stabilizes working memory representations
+    authors: '**Zhang, Z.**, & Lewis-Peacock, J.A. (2024)'
+    badge: J Neurosci
+    figure: serial-dependence
+    alt: How similar and dissimilar past orientations influence the current memory.
+    year: 2024
+    venue: Journal of Neuroscience
+    pdf: https://www.jneurosci.org/content/44/32/e2399232024
+
+  - title: 'Bend but don’t break: Prioritization protects working memory from displacement but leaves it vulnerable to distortion from distraction'
+    authors: '**Zhang, Z.**, & Lewis-Peacock, J.A. (2023)'
+    badge: Cognition
+    figure: bend-dont-break
+    alt: Posterior distributions for shifts in target reports and swaps to distractors.
+    year: 2023
+    venue: Cognition
+    pdf: https://doi.org/10.1016/j.cognition.2023.105574
+
+  - title: Explicit attentional goals unlock implicit spatial statistical learning
+    authors: '**Zhang, Z.**, & Carlisle, N.B. (2023)'
+    badge: JEP General
+    figure: spatial-learning
+    alt: An active object–location association guides the spatial priority map.
+    year: 2023
+    venue: 'Journal of Experimental Psychology: General'
+    pdf: https://doi.org/10.1037/xge0001368
+
+  - title: Prioritization sharpens working memories but does not protect them from distraction
+    authors: '**Zhang, Z.**, & Lewis-Peacock, J.A. (2023)'
+    badge: JEP General
+    figure: memory-sharpening
+    alt: Prioritized and unprioritized working memories alongside a distractor.
+    year: 2023
+    venue: 'Journal of Experimental Psychology: General'
+    pdf: https://doi.org/10.1037/xge0001309
+
+  - title: Assessing recoding accounts of negative attentional templates using behavior and eye tracking
+    authors: '**Zhang, Z.**, & Carlisle, N.B. (2022)'
+    badge: JEP LMC
+    figure: negative-templates
+    year: 2022
+    venue: 'Journal of Experimental Psychology: Learning, Memory, and Cognition'
+    pdf: https://doi.org/10.1037/xlm0001183
+
+  - title: Benefits from negative templates in easy and difficult search depend on rapid distractor rejection and enhanced guidance
+    authors: '**Zhang, Z.**, Sahatdjian, R., & Carlisle, N.B. (2022)'
+    badge: Vision Research
+    figure: distractor-rejection
+    year: 2022
+    venue: Vision Research
+    pdf: https://doi.org/10.1016/j.visres.2022.108031
+
+  - title: Probing early attention following negative and positive templates
+    authors: '**Zhang, Z.**, Gapelin, N., & Carlisle, N.B. (2020)'
+    badge: AP&P
+    figure: early-attention
+    year: 2020
+    venue: Attention, Perception, & Psychophysics
+    pdf: https://doi.org/10.3758/s13414-019-01864-8
