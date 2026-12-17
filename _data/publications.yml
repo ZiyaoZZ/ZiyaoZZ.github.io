@@ -6,6 +6,7 @@ groups:
   - title: Working memory adaptively recomputes plans amid distraction
     authors: '**Zhang, Z.**, & Lewis-Peacock, J. A.'
     badge: Preprint
+    method: "Eye-tracking + EEG: ML"
     figure: encode_combined
     alt: Example trials showing movement paths and the timing of encoding and delay periods.
     preprint: https://www.biorxiv.org/content/10.64898/2026.08.03.742569v1.full.pdf
@@ -15,6 +16,7 @@ groups:
   - title: Proactive feature-specific suppression in a learned suppression task
     authors: Tong, M., **Zhang, Z.**, Carlisle, N.B.
     badge: Under review
+    method: "EEG: SSVEP"
     figure: MATT2026
     alt: RESS scalp map showing normalized activation during the learned suppression task.
 - heading: Journal Publications
@@ -23,6 +25,7 @@ groups:
   - title: Working memory constraints on replanning following distraction
     authors: '**Zhang, Z.**, & Lewis-Peacock, J.A. (2026)'
     badge: Commun Psychol
+    method: "Beh"
     figure: replanning
     alt: Replanning task showing memory load and distraction intervals.
     year: 2026
@@ -33,6 +36,7 @@ groups:
   - title: Orthogonal neural subspaces in working memory circuits support interference protection and flexible updates
     authors: Yuezhang, L.†, **Ziyao, Z.†**, Lewis-Peacock, J.A., Wei, X.X. (2026)
     badge: CCN
+    method: "RNN + Ephys"
     figure: neural-subspaces
     alt: Neural trajectories during distractor and update trials.
     year: 2026
@@ -43,6 +47,7 @@ groups:
   - title: Rapid inversion of singleton distractor representations underlies learned attentional suppression
     authors: '**Zhang, Z.**, & Lewis-Peacock, J.A. (2026)'
     badge: J Neurosci
+    method: "EEG: ML"
     figure: singleton-inversion
     alt: Spatial priority maps showing pop-out, inversion and target guidance.
     year: 2026
@@ -53,6 +58,7 @@ groups:
   - title: Temporal expectation triggers competition in working memory that leads to forgetting
     authors: Duan, Z.†, **Zhang, Z.†**, & Lewis-Peacock, J. A. (2026)
     badge: Neuropsychologia
+    method: "EEG: ML"
     figure: temporal-expectation
     alt: Evidence for face and scene memories across early and late delays.
     year: 2026
@@ -64,6 +70,7 @@ groups:
   - title: 'Neural distinctions between social and non-social reward anticipation: an examination of activation magnitude, representational patterns, individual differences, and functional connectivity'
     authors: Jiang, Y., **Ziyao, Z.**, Khader, A., Church, J., Lewis-Peacock, J.A., Beer, J. (2026)
     badge: J Cogn Neurosci
+    method: "fMRI"
     figure: reward-anticipation
     alt: Brain regions involved in reward anticipation, shown from four views.
     year: 2026
@@ -73,6 +80,7 @@ groups:
   - title: The consequences of strategic prioritization in working memory
     authors: Vergauwe, E., Hautekiet, C., **Zhang, Z.**, & Lewis-Peacock, J.A. (2026)
     badge: Psychon Bull Rev
+    method: "Beh"
     figure: strategic-prioritization
     year: 2026
     venue: Psychonomic Bulletin & Review
@@ -82,6 +90,7 @@ groups:
   - title: Maintenance suppression enhances subsequent associative learning
     authors: '**Zhang, Z.**, & Lewis-Peacock, J.A. (2025)'
     badge: PNAS
+    method: "fMRI"
     figure: associative-learning
     alt: Cortical activation maps for the maintenance suppression study.
     year: 2025
@@ -91,6 +100,7 @@ groups:
   - title: Signal intrusion explains divergent effects of visual distraction on working memory
     authors: '**Zhang, Z.** & Lewis-Peacock, J.A. (2025)'
     badge: Psychol Sci
+    method: "Cognitive Model"
     figure: signal-intrusion
     alt: How distractor distance relates to memory bias, precision and guessing.
     year: 2025
@@ -101,6 +111,7 @@ groups:
   - title: Integration of history information drives serial dependence and stabilizes working memory representations
     authors: '**Zhang, Z.**, & Lewis-Peacock, J.A. (2024)'
     badge: J Neurosci
+    method: "EEG: ML"
     figure: serial-dependence
     alt: How similar and dissimilar past orientations influence the current memory.
     year: 2024
@@ -110,6 +121,7 @@ groups:
   - title: 'Bend but don’t break: Prioritization protects working memory from displacement but leaves it vulnerable to distortion from distraction'
     authors: '**Zhang, Z.**, & Lewis-Peacock, J.A. (2023)'
     badge: Cognition
+    method: "Cognitive Model"
     figure: bend-dont-break
     alt: Posterior distributions for shifts in target reports and swaps to distractors.
     year: 2023
@@ -119,6 +131,7 @@ groups:
   - title: Explicit attentional goals unlock implicit spatial statistical learning
     authors: '**Zhang, Z.**, & Carlisle, N.B. (2023)'
     badge: JEP General
+    method: "Beh"
     figure: spatial-learning
     alt: An active object–location association guides the spatial priority map.
     year: 2023
@@ -128,6 +141,7 @@ groups:
   - title: Prioritization sharpens working memories but does not protect them from distraction
     authors: '**Zhang, Z.**, & Lewis-Peacock, J.A. (2023)'
     badge: JEP General
+    method: "Cognitive Model"
     figure: memory-sharpening
     alt: Prioritized and unprioritized working memories alongside a distractor.
     year: 2023
@@ -137,6 +151,7 @@ groups:
   - title: Assessing recoding accounts of negative attentional templates using behavior and eye tracking
     authors: '**Zhang, Z.**, & Carlisle, N.B. (2022)'
     badge: JEP LMC
+    method: "Eye tracking"
     figure: negative-templates
     year: 2022
     venue: 'Journal of Experimental Psychology: Learning, Memory, and Cognition'
@@ -145,6 +160,7 @@ groups:
   - title: Benefits from negative templates in easy and difficult search depend on rapid distractor rejection and enhanced guidance
     authors: '**Zhang, Z.**, Sahatdjian, R., & Carlisle, N.B. (2022)'
     badge: Vision Research
+    method: "Eye tracking"
     figure: distractor-rejection
     year: 2022
     venue: Vision Research
@@ -153,6 +169,7 @@ groups:
   - title: Probing early attention following negative and positive templates
     authors: '**Zhang, Z.**, Gapelin, N., & Carlisle, N.B. (2020)'
     badge: AP&P
+    method: "Beh"
     figure: early-attention
     year: 2020
     venue: Attention, Perception, & Psychophysics

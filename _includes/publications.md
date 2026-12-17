@@ -22,20 +22,23 @@
     {% endfor %}
     {% assign url = paper.pdf | default: paper.preprint %}
     <article class="paper">
-      {% if paths contains mp4 or paths contains webm %}
-        <video class="paper-figure" autoplay playsinline muted loop
-               aria-label="{{ paper.alt | default: paper.title | escape }}"
-               {% if image %}poster="{{ image | relative_url }}"{% endif %}>
-          {% if paths contains mp4 %}<source src="{{ mp4 | relative_url }}" type="video/mp4">{% endif %}
-          {% if paths contains webm %}<source src="{{ webm | relative_url }}" type="video/webm">{% endif %}
-        </video>
-      {% elsif image %}
-        <a class="paper-figure" href="{{ image | relative_url }}">
-          <img loading="lazy" src="{{ image | relative_url }}" alt="{{ paper.alt | default: paper.title | escape }}">
-        </a>
-      {% else %}
-        <div class="paper-label" aria-hidden="true">{{ paper.badge | escape }}</div>
-      {% endif %}
+      <div class="paper-media">
+        {% if paper.method %}<span class="paper-method">{{ paper.method | escape }}</span>{% endif %}
+        {% if paths contains mp4 or paths contains webm %}
+          <video class="paper-figure" autoplay playsinline muted loop
+                 aria-label="{{ paper.alt | default: paper.title | escape }}"
+                 {% if image %}poster="{{ image | relative_url }}"{% endif %}>
+            {% if paths contains mp4 %}<source src="{{ mp4 | relative_url }}" type="video/mp4">{% endif %}
+            {% if paths contains webm %}<source src="{{ webm | relative_url }}" type="video/webm">{% endif %}
+          </video>
+        {% elsif image %}
+          <a class="paper-figure" href="{{ image | relative_url }}">
+            <img loading="lazy" src="{{ image | relative_url }}" alt="{{ paper.alt | default: paper.title | escape }}">
+          </a>
+        {% else %}
+          <div class="paper-label" aria-hidden="true">{{ paper.badge | escape }}</div>
+        {% endif %}
+      </div>
       <div>
         <h4>{% if url %}<a href="{{ url | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h4>
         <div>{{ paper.authors | markdownify | remove: '<p>' | remove: '</p>' }}</div>

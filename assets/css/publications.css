@@ -39,6 +39,29 @@
   text-decoration: underline;
 }
 
+.paper-media {
+  min-width: 0;
+}
+
+.paper-method {
+  display: block;
+  position: relative;
+  z-index: 1;
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0 0 -4px -4px;
+  padding: .2rem .7rem;
+  border-radius: 5px;
+  background: #0757a5;
+  color: white;
+  box-shadow: 0 2px 5px #002d6033;
+  font-size: .85rem;
+  font-weight: 600;
+  line-height: 1.2;
+  pointer-events: none;
+}
+
 .paper-figure, .paper-label {
   display: grid;
   place-items: center;
@@ -100,14 +123,13 @@ video.paper-figure {
     gap: .75rem;
   }
 
-  .paper-figure, video.paper-figure {
+  .paper-media {
     width: min(100%, 280px);
     justify-self: center;
   }
 
   .paper-label {
-    justify-self: start;
-    min-height: 0;
+    min-height: 2.5rem;
     padding: .2rem .6rem;
   }
 }
