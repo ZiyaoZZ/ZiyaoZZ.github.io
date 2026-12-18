@@ -95,8 +95,20 @@
         {% assign files = site.static_files | map: "path" %}
         {% if files contains "/assets/video/brain.mp4" %}
         <video class="research-video" autoplay muted loop playsinline width="600" height="500"
-               aria-label="Rotating T1 MRI reconstruction with sagittal and axial cutaways"
-               src="{{ '/assets/video/brain.mp4' | relative_url }}"></video>
+               aria-label="Rotating T1 MRI reconstruction with sagittal and axial cutaways">
+          {% if site.auto_dark_mode and files contains "/assets/video/brain-dark.mp4" %}
+          <source src="{{ '/assets/video/brain-dark.mp4' | relative_url }}" media="(prefers-color-scheme: dark)" type="video/mp4">
+          {% endif %}
+          <source src="{{ '/assets/video/brain.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        {% if site.auto_dark_mode and files contains "/assets/video/brain-dark.mp4" %}
+        <script>
+          // Re-evaluate the video sources when the system theme changes.
+          window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+            document.querySelector('.research-video').load();
+          });
+        </script>
+        {% endif %}
         {% endif %}
         {% include globe.html %}
       </header>
