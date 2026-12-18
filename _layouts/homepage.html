@@ -32,7 +32,7 @@
     <link rel="stylesheet" href="./assets/css/style-no-dark-mode.css">
     {% endif %}
     <link rel="stylesheet" href="./assets/css/publications.css?v={{ site.time | date: '%s' }}">
-    <link rel="stylesheet" href="{{ '/assets/globe/globe.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/globe/globe.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
   </head>
   <body>
@@ -94,21 +94,50 @@
 
         {% assign files = site.static_files | map: "path" %}
         {% if files contains "/assets/video/brain.mp4" %}
-        <video class="research-video" autoplay muted loop playsinline width="600" height="500"
-               aria-label="Rotating T1 MRI reconstruction with sagittal and axial cutaways">
-          {% if site.auto_dark_mode and files contains "/assets/video/brain-dark.mp4" %}
-          <source src="{{ '/assets/video/brain-dark.mp4' | relative_url }}" media="(prefers-color-scheme: dark)" type="video/mp4">
-          {% endif %}
-          <source src="{{ '/assets/video/brain.mp4' | relative_url }}" type="video/mp4">
-        </video>
-        {% if site.auto_dark_mode and files contains "/assets/video/brain-dark.mp4" %}
+        <button type="button" class="brain-preview" aria-label="Play brain MRI animation">
+          <video class="research-video" autoplay muted loop playsinline width="600" height="500"
+                 aria-hidden="true">
+            {% if site.auto_dark_mode and files contains "/assets/video/brain-dark.mp4" %}
+            <source src="{{ '/assets/video/brain-dark.mp4' | relative_url }}" media="(prefers-color-scheme: dark)" type="video/mp4">
+            {% endif %}
+            <source src="{{ '/assets/video/brain.mp4' | relative_url }}" type="video/mp4">
+          </video>
+          <picture>
+            {% if site.auto_dark_mode %}
+            <source srcset="{{ '/assets/video/brain-dark.jpg' | relative_url }}" media="(prefers-color-scheme: dark)">
+            {% endif %}
+            <img src="{{ '/assets/video/brain.jpg' | relative_url }}" alt="T1 MRI brain cutaway" width="600" height="500">
+          </picture>
+        </button>
         <script>
-          // Re-evaluate the video sources when the system theme changes.
-          window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
-            document.querySelector('.research-video').load();
-          });
+          (() => {
+            const button = document.querySelector('.brain-preview');
+            const video = button.querySelector('video');
+            const cover = button.querySelector('picture');
+            function showCover() {
+              cover.hidden = false;
+              button.setAttribute('aria-label', 'Play brain MRI animation');
+            }
+            function playing() {
+              cover.hidden = true;
+              button.setAttribute('aria-label', 'Pause brain MRI animation');
+            }
+            function play() {
+              video.muted = true;
+              video.play().catch(showCover);
+            }
+            video.addEventListener('playing', playing);
+            video.addEventListener('pause', () => button.setAttribute('aria-label', 'Play brain MRI animation'));
+            video.addEventListener('error', showCover);
+            button.addEventListener('click', () => video.paused ? play() : video.pause());
+            window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+              showCover();
+              video.load();
+              play();
+            });
+            play();
+          })();
         </script>
-        {% endif %}
         {% endif %}
         {% include globe.html %}
       </header>

@@ -43,26 +43,40 @@
 @media print { .academic-globe { display: none; } }
 
 /* Match the visible brain to the globe, allowing for the video's white border. */
-header:has(.research-video) {
+header:has(.brain-preview) {
   --globe-size: 164px;
 }
 
-.research-video {
+.brain-preview {
+  position: relative;
   display: block;
-  width: calc(var(--globe-size) * 1.06);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  overflow: hidden;
+  width: calc(var(--globe-size, 164px) * 1.06);
   height: auto;
   aspect-ratio: 1.08;
-  object-fit: cover;
   margin: 0 auto .5rem;
   border-radius: 8px;
 }
 
-.research-video + .academic-globe {
+.brain-preview video, .brain-preview img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.brain-preview + .academic-globe {
   width: var(--globe-size);
 }
 
 @media (min-width: 961px) {
-  header:has(.research-video) {
+  header:has(.brain-preview) {
     --globe-size: clamp(144px, 50vh - 250px, 198px);
     box-sizing: border-box;
     max-height: 100vh;
@@ -72,7 +86,7 @@ header:has(.research-video) {
 }
 
 @media (min-width: 961px) and (max-height: 800px) {
-  header:has(.research-video) .image.avatar img {
+  header:has(.brain-preview) .image.avatar img {
     width: 150px !important;
     height: 150px !important;
     padding: 10px;
