@@ -89,6 +89,7 @@ groups:
     badge: Psychon Bull Rev
     method: "Beh"
     figure: strategic-prioritization
+    alt: Two upright working memory items with a yellow spotlight highlighting the prioritized item.
     year: 2026
     venue: Psychonomic Bulletin & Review
     pdf: http://link.springer.com/article/10.3758/s13423-026-02922-7
@@ -159,7 +160,8 @@ groups:
     authors: '**Zhang, Z.**, & Carlisle, N.B. (2022)'
     badge: JEP LMC
     method: "Eye tracking"
-    figure: negative-templates
+    figure: early-attention
+    alt: Target and distractor templates combine to guide attention toward the target and away from the distractor.
     year: 2022
     venue: 'Journal of Experimental Psychology: Learning, Memory, and Cognition'
     pdf: https://doi.org/10.1037/xlm0001183
@@ -169,6 +171,7 @@ groups:
     badge: Vision Research
     method: "Eye tracking"
     figure: distractor-rejection
+    alt: Guidance benefits across the first four fixations for positive and negative cues in easy and difficult visual search.
     year: 2022
     venue: Vision Research
     pdf: https://doi.org/10.1016/j.visres.2022.108031
@@ -177,7 +180,8 @@ groups:
     authors: '**Zhang, Z.**, Gapelin, N., & Carlisle, N.B. (2020)'
     badge: AP&P
     method: "Beh"
-    figure: early-attention
+    figure: APP2019
+    alt: Target-side letter reports rise from 25 to 400 ms for positive and negative cues and stay near 50% for neutral cues.
     year: 2020
     venue: Attention, Perception, & Psychophysics
     pdf: https://doi.org/10.3758/s13414-019-01864-8
