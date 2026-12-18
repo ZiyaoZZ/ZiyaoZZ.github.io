@@ -15,25 +15,6 @@
   border-radius: 50%;
 }
 .academic-globe canvas:active { cursor: grabbing; }
-.globe-controls {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: absolute;
-  right: 0;
-  bottom: 0;
-}
-.globe-controls button {
-  border: 1px solid #598db477;
-  border-radius: 50%;
-  width: 26px;
-  height: 26px;
-  color: inherit;
-  background: transparent;
-  font: bold 11px system-ui;
-  cursor: pointer;
-}
-.globe-controls button:hover { background: #6ab4ea33; }
 .globe-stop {
   position: absolute;
   top: 18%;

@@ -8,7 +8,6 @@
   const canvas = root.querySelector('canvas');
   const ctx = canvas.getContext('2d');
   const caption = root.querySelector('.globe-stop');
-  const button = root.querySelector('button');
   const rad = Math.PI / 180;
   const point = (lon, lat) => [
     Math.sin(lon * rad) * Math.cos(lat * rad),
@@ -119,8 +118,6 @@
   }
   function update() {
     clearInterval(timer);
-    button.textContent = playing ? 'Ⅱ' : '▶';
-    button.setAttribute('aria-label', playing ? 'Pause journey' : 'Resume journey');
     if (playing && visible && !document.hidden && !drag) timer = setInterval(tick, 40);
   }
   function nearest(e) {
@@ -138,32 +135,47 @@
   canvas.onpointerdown = e => {
     canvas.setPointerCapture(e.pointerId);
     drag = {x: e.clientX, y: e.clientY, longitude, latitude};
-    playing = false;
     update();
   };
   canvas.onpointermove = e => {
-    if (!drag) return;
+    if (!drag || Math.hypot(e.clientX - drag.x, e.clientY - drag.y) < 4) return;
+    drag.moved = true;
+    elapsed = 0;
+    playing = false;
     longitude = drag.longitude - (e.clientX - drag.x) * .65;
     latitude = Math.max(-90, Math.min(90, drag.latitude + (e.clientY - drag.y) * .65));
     draw(null);
   };
   canvas.onpointerup = e => {
     const stop = nearest(e);
-    if (stop) focusStop(stops.indexOf(stop));
+    if (drag?.moved) {
+      if (stop) focusStop(stops.indexOf(stop));
+    } else if (stop && stop !== stops[index]) {
+      playing = false;
+      focusStop(stops.indexOf(stop));
+    } else {
+      toggleJourney();
+    }
   };
-  canvas.onlostpointercapture = () => { drag = null; };
+  canvas.onlostpointercapture = () => { drag = null; update(); };
+  function toggleJourney() {
+    playing = !playing;
+    if (playing && !elapsed) focusStop(index);
+    update();
+  }
   canvas.onkeydown = e => {
+    if (e.key === ' ' || e.key === 'Enter') {
+      e.preventDefault();
+      if (!e.repeat) toggleJourney();
+      return;
+    }
     if (!['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
     e.preventDefault();
     playing = false;
     focusStop(index + (e.key === 'ArrowRight' ? 1 : -1));
     update();
   };
-  button.onclick = () => {
-    playing = !playing;
-    if (playing) focusStop(index);
-    update();
-  };
+
   root.hidden = false;
   draw();
   document.addEventListener('visibilitychange', update);
