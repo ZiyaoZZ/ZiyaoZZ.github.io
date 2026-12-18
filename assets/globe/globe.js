@@ -16,8 +16,8 @@
   const dots = [];
   for (let i = 0; i < land.length; i += 2) dots.push(point(land[i], land[i + 1]));
   const stops = [
-    ['Wenzhou', 120.70, 28.00],
-    ['Wuhan', 114.36, 30.52],
+    ['Wenzhou, Zhejiang', 120.70, 28.00],
+    ['Wuhan, Hubei', 114.36, 30.52],
     ['Bethlehem, PA', -75.38, 40.61],
     ['Austin, TX', -97.74, 30.28],
     ['Berkeley, CA', -122.26, 37.87]
