@@ -92,6 +92,12 @@
         </div>
         <br>
 
+        {% assign files = site.static_files | map: "path" %}
+        {% if files contains "/assets/video/brain.mp4" %}
+        <video class="research-video" autoplay muted loop playsinline width="600" height="500"
+               aria-label="Rotating T1 MRI reconstruction with sagittal and axial cutaways"
+               src="{{ '/assets/video/brain.mp4' | relative_url }}"></video>
+        {% endif %}
         {% include globe.html %}
       </header>
       <section>
